@@ -32,4 +32,4 @@ rotation = 1.5707964
 shape = SubResource("RectangleShape2D_7nqeb")
 
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("1_7nqeb")]
-position = Vector2(500, 350)
+position = Vector2(543, 231)

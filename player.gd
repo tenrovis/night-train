@@ -1,10 +1,10 @@
 extends CharacterBody2D
 
 var speed = 200
+var gravity = 800
 
-func _physics_process(_delta):
+func _physics_process(delta):
 	var direction = Input.get_axis("ui_left", "ui_right")
 	velocity.x = direction * speed
-	var directionUpDown = Input.get_axis("ui_up", "ui_down")
-	velocity.y = directionUpDown * speed
+	velocity.y += gravity*delta
 	move_and_slide()
