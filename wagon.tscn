@@ -2,6 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://player.tscn" id="1_7nqeb"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3qa"]
+size = Vector2(2776, 18.5)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_f6a36"]
 size = Vector2(2755.25, 18.5)
 
@@ -10,12 +13,26 @@ size = Vector2(369.125, 20)
 
 [node name="Wagon" type="Node2D" unique_id=1688792312]
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1576902538]
+offset_left = 236.0
+offset_top = 2.0
+offset_right = 3005.0
+offset_bottom = 408.0
+color = Color(0.16862746, 0.1764706, 0.25882354, 1)
+
+[node name="ColorRectFloor" type="ColorRect" parent="." unique_id=830925292]
+offset_left = 236.0
+offset_top = 389.0
+offset_right = 3012.0
+offset_bottom = 408.0
+color = Color(0.23921569, 0.17254902, 0.18039216, 1)
+
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1961060654]
 position = Vector2(266, 396)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1597894320]
-position = Vector2(1368.375, 2.25)
-shape = SubResource("RectangleShape2D_f6a36")
+position = Vector2(1358, 2.25)
+shape = SubResource("RectangleShape2D_xo3qa")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=959287581]
 position = Vector2(1368, -385)
