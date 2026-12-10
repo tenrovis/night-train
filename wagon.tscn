@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://di3u1uayh3in4"]
+
+[ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://player.tscn" id="1_7nqeb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f6a36"]
+size = Vector2(676.5, 18.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7nqeb"]
+size = Vector2(404.25, 20)
+
+[node name="Wagon" type="Node2D" unique_id=1688792312]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1961060654]
+position = Vector2(266, 396)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1597894320]
+position = Vector2(328.5, 0.5)
+shape = SubResource("RectangleShape2D_f6a36")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=959287581]
+position = Vector2(328.75, -384.75)
+shape = SubResource("RectangleShape2D_f6a36")
+
+[node name="CollisionShape2DLeft" type="CollisionShape2D" parent="StaticBody2D" unique_id=1183218176]
+position = Vector2(-20, -192.25)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_7nqeb")
+
+[node name="CollisionShape2DRight" type="CollisionShape2D" parent="StaticBody2D" unique_id=1368693689]
+position = Vector2(677, -192.125)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_7nqeb")
+
+[node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("1_7nqeb")]
+position = Vector2(500, 350)
