@@ -14,3 +14,5 @@ texture = ExtResource("1_4flbx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1004335199]
 shape = SubResource("RectangleShape2D_f6a36")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=5717529]
