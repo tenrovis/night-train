@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://behbfiec33l4r" path="res://player.gd" id="1_onrkg"]
 [ext_resource type="Texture2D" uid="uid://c3iwogbkp5u51" path="res://buck.png" id="2_onrkg"]
+[ext_resource type="Script" uid="uid://d2p5jp00r0w1k" path="res://camera_2d.gd" id="3_i3pqv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_f6a36"]
 size = Vector2(65, 186)
@@ -17,3 +18,4 @@ position = Vector2(-7.5, 12)
 shape = SubResource("RectangleShape2D_f6a36")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=5717529]
+script = ExtResource("3_i3pqv")

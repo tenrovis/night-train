@@ -78,6 +78,15 @@ offset_top = 86.0
 offset_right = 1927.0
 offset_bottom = 194.0
 color = Color(0.110725455, 0.116559796, 0.17815992, 1)
+script = ExtResource("4_f062u")
+
+[node name="Light" type="ColorRect" parent="window2" unique_id=12475618]
+layout_mode = 0
+offset_left = -600.0
+offset_top = 48.0
+offset_right = -594.0
+offset_bottom = 54.0
+color = Color(1, 0.75686276, 0.1764706, 1)
 
 [node name="window3" type="ColorRect" parent="." unique_id=1182069031]
 offset_left = 2200.0
@@ -85,6 +94,15 @@ offset_top = 86.0
 offset_right = 2777.0
 offset_bottom = 194.0
 color = Color(0.110725455, 0.116559796, 0.17815992, 1)
+script = ExtResource("4_f062u")
+
+[node name="Light" type="ColorRect" parent="window3" unique_id=31834298]
+layout_mode = 0
+offset_left = -1450.0
+offset_top = 48.0
+offset_right = -1444.0
+offset_bottom = 54.0
+color = Color(1, 0.75686276, 0.1764706, 1)
 
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("1_7nqeb")]
 position = Vector2(543, 231)
