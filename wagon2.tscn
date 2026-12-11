@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://b7kpy78s0jk3x"]
+
+[ext_resource type="Script" uid="uid://bcek60qp6q57" path="res://wagon.gd" id="1_mal8g"]
+[ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://player.tscn" id="2_27mfg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3qa"]
+size = Vector2(2776, 18.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f6a36"]
+size = Vector2(2755.25, 18.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7nqeb"]
+size = Vector2(369.125, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t5jfb"]
+size = Vector2(40, 100)
+
+[node name="Wagon" type="Node2D" unique_id=1688792312]
+script = ExtResource("1_mal8g")
+next_wagon = "res://wagon.tscn"
+
+[node name="TrainBack" type="ColorRect" parent="." unique_id=1576902538]
+offset_left = 236.0
+offset_top = 2.0
+offset_right = 3005.0
+offset_bottom = 408.0
+color = Color(0.119429715, 0.20324525, 0.18767425, 1)
+
+[node name="FloorColor" type="ColorRect" parent="." unique_id=830925292]
+offset_left = 236.0
+offset_top = 389.0
+offset_right = 3012.0
+offset_bottom = 408.0
+color = Color(0.23921569, 0.17254902, 0.18039216, 1)
+
+[node name="Frame" type="StaticBody2D" parent="." unique_id=1961060654]
+
+[node name="DownBorder" type="CollisionShape2D" parent="Frame" unique_id=1597894320]
+position = Vector2(1624, 398.25)
+shape = SubResource("RectangleShape2D_xo3qa")
+
+[node name="UpBorder" type="CollisionShape2D" parent="Frame" unique_id=959287581]
+position = Vector2(1624, 11)
+shape = SubResource("RectangleShape2D_f6a36")
+
+[node name="LeftBorder" type="CollisionShape2D" parent="Frame" unique_id=1183218176]
+position = Vector2(246, 203.75)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_7nqeb")
+
+[node name="RightBorder" type="CollisionShape2D" parent="Frame" unique_id=1368693689]
+position = Vector2(3002, 203.75)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_7nqeb")
+
+[node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("2_27mfg")]
+position = Vector2(543, 231)
+
+[node name="Door" type="Area2D" parent="." unique_id=1929184286]
+position = Vector2(2960, 340)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=566959097]
+shape = SubResource("RectangleShape2D_t5jfb")
+
+[connection signal="body_entered" from="Door" to="." method="_on_door_body_entered"]

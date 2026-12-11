@@ -17,6 +17,7 @@ size = Vector2(40, 100)
 
 [node name="Wagon" type="Node2D" unique_id=1688792312]
 script = ExtResource("1_xo3qa")
+next_wagon = "res://wagon2.tscn"
 
 [node name="TrainBack" type="ColorRect" parent="." unique_id=1576902538]
 offset_left = 236.0
