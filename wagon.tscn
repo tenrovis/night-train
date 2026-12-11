@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://bcek60qp6q57" path="res://wagon.gd" id="1_xo3qa"]
 [ext_resource type="PackedScene" uid="uid://barwe73inbpuy" path="res://memory.tscn" id="3_c5bxp"]
 [ext_resource type="Script" uid="uid://bukbsvkui7rra" path="res://window.gd" id="4_f062u"]
+[ext_resource type="AudioStream" uid="uid://s1r74mimncee" path="res://wheels.ogg" id="5_8lrqa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3qa"]
 size = Vector2(2776, 18.5)
@@ -116,5 +117,9 @@ shape = SubResource("RectangleShape2D_t5jfb")
 [node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_c5bxp")]
 position = Vector2(1757, 366)
 LabelText = "Hello Buck"
+
+[node name="WheelsSound" type="AudioStreamPlayer" parent="." unique_id=1125224277]
+stream = ExtResource("5_8lrqa")
+autoplay = true
 
 [connection signal="body_entered" from="Door" to="." method="_on_door_body_entered"]
