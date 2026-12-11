@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bcek60qp6q57" path="res://wagon.gd" id="1_mal8g"]
 [ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://player.tscn" id="2_27mfg"]
+[ext_resource type="PackedScene" uid="uid://barwe73inbpuy" path="res://memory.tscn" id="3_27mfg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3qa"]
 size = Vector2(2776, 18.5)
@@ -61,5 +62,9 @@ position = Vector2(2960, 340)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=566959097]
 shape = SubResource("RectangleShape2D_t5jfb")
+
+[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_27mfg")]
+position = Vector2(815, 364)
+LabelText = "Do You remember me? "
 
 [connection signal="body_entered" from="Door" to="." method="_on_door_body_entered"]

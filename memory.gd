@@ -15,7 +15,7 @@ func _on_body_exited(body: Node2D) -> void:
 				player_near = false
 				memoryLabel.visible=false
 
-func _process(delta):
+func _process(_delta):
 	memoryLabel.text=LabelText
 	if player_near and Input.is_action_just_pressed("interact"):
 		memoryLabel.visible=true

@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-var speed = 200 #test... orig 200
+var speed = 800 #test... orig 200
 var gravity = 800
 var t = 0.0
 
