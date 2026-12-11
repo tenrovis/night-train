@@ -66,9 +66,10 @@ position = Vector2(2960, 340)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=566959097]
 shape = SubResource("RectangleShape2D_t5jfb")
 
-[node name="Memory" type="Area2D" parent="." unique_id=373419611]
+[node name="Memory" type="Area2D" parent="." unique_id=373419611 node_paths=PackedStringArray("memoryLabel")]
 position = Vector2(1757, 366)
 script = ExtResource("3_c5bxp")
+memoryLabel = NodePath("../CanvasLayer/Label")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Memory" unique_id=1314260180]
 position = Vector2(0, 4.5)
@@ -81,6 +82,24 @@ offset_right = 16.0
 offset_bottom = 23.0
 color = Color(0.69803923, 0.56078434, 0.39215687, 1)
 metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=878512989]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=608954179]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -41.0
+offset_top = -23.0
+offset_right = 41.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Hello buck"
+horizontal_alignment = 3
+vertical_alignment = 3
 
 [connection signal="body_entered" from="Door" to="." method="_on_door_body_entered"]
 [connection signal="body_entered" from="Memory" to="Memory" method="_on_body_entered"]
