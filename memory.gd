@@ -1,6 +1,7 @@
 extends Area2D
 var player_near = false
 @export var memoryLabel: Label
+@export var LabelText: String
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Buck":
@@ -15,6 +16,7 @@ func _on_body_exited(body: Node2D) -> void:
 				memoryLabel.visible=false
 
 func _process(delta):
+	memoryLabel.text=LabelText
 	if player_near and Input.is_action_just_pressed("interact"):
 		memoryLabel.visible=true
 	

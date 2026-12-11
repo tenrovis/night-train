@@ -70,6 +70,7 @@ shape = SubResource("RectangleShape2D_t5jfb")
 position = Vector2(1757, 366)
 script = ExtResource("3_c5bxp")
 memoryLabel = NodePath("../CanvasLayer/Label")
+LabelText = "Hello "
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Memory" unique_id=1314260180]
 position = Vector2(0, 4.5)
@@ -97,7 +98,7 @@ offset_top = -23.0
 offset_right = 41.0
 grow_horizontal = 2
 grow_vertical = 0
-text = "Hello buck"
+text = "LabelText"
 horizontal_alignment = 3
 vertical_alignment = 3
 
