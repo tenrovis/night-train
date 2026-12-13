@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://cjlvisjdn7olq"]
+
+[ext_resource type="Script" uid="uid://bcek60qp6q57" path="res://wagon.gd" id="1_ph1ng"]
+[ext_resource type="PackedScene" uid="uid://barwe73inbpuy" path="res://memory.tscn" id="3_x8osn"]
+[ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://player.tscn" id="4_ardar"]
+[ext_resource type="Texture2D" uid="uid://xjtldvdhhkon" path="res://frances.png" id="4_ph1ng"]
+[ext_resource type="Texture2D" uid="uid://xrhu34xgv1w6" path="res://fish.png" id="5_7u0im"]
+[ext_resource type="AudioStream" uid="uid://s1r74mimncee" path="res://wheels.ogg" id="5_xucfa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3qa"]
+size = Vector2(2776, 18.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f6a36"]
+size = Vector2(2755.25, 18.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7nqeb"]
+size = Vector2(369.125, 20)
+
+[node name="Wagon" type="Node2D" unique_id=1688792312]
+script = ExtResource("1_ph1ng")
+next_wagon = "res://station.tscn"
+
+[node name="TrainBack" type="ColorRect" parent="." unique_id=1576902538]
+offset_left = 236.0
+offset_top = 2.0
+offset_right = 3005.0
+offset_bottom = 408.0
+color = Color(0.62352943, 0.7019608, 0.7607843, 1)
+
+[node name="FloorColor" type="ColorRect" parent="." unique_id=830925292]
+offset_left = 236.0
+offset_top = 389.0
+offset_right = 3012.0
+offset_bottom = 408.0
+color = Color(0.23921569, 0.17254902, 0.18039216, 1)
+
+[node name="Frame" type="StaticBody2D" parent="." unique_id=1961060654]
+
+[node name="DownBorder" type="CollisionShape2D" parent="Frame" unique_id=1597894320]
+position = Vector2(1624, 398.25)
+shape = SubResource("RectangleShape2D_xo3qa")
+
+[node name="UpBorder" type="CollisionShape2D" parent="Frame" unique_id=959287581]
+position = Vector2(1624, 11)
+shape = SubResource("RectangleShape2D_f6a36")
+
+[node name="LeftBorder" type="CollisionShape2D" parent="Frame" unique_id=1183218176]
+position = Vector2(246, 203.75)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_7nqeb")
+
+[node name="RightBorder" type="CollisionShape2D" parent="Frame" unique_id=1368693689]
+position = Vector2(3002, 203.75)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_7nqeb")
+
+[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_x8osn")]
+position = Vector2(2618, 458)
+LabelText = "Здравствуйте, знакомы?"
+stage = 0
+
+[node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("4_ardar")]
+position = Vector2(543, 231)
+
+[node name="WheelsSound" type="AudioStreamPlayer" parent="." unique_id=880790752]
+stream = ExtResource("5_xucfa")
+autoplay = true
+
+[node name="Frances" type="Sprite2D" parent="." unique_id=938466050]
+position = Vector2(2603, 268)
+texture = ExtResource("4_ph1ng")
+flip_h = true
+
+[node name="Fish" type="Sprite2D" parent="." unique_id=806997335]
+position = Vector2(2584, 243)
+texture = ExtResource("5_7u0im")
+flip_h = true

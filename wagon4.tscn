@@ -20,7 +20,7 @@ size = Vector2(40, 100)
 
 [node name="Wagon" type="Node2D" unique_id=1688792312]
 script = ExtResource("1_xh0i5")
-next_wagon = "res://station.tscn"
+next_wagon = "res://platform.tscn"
 
 [node name="TrainBack" type="ColorRect" parent="." unique_id=1576902538]
 offset_left = 236.0
@@ -108,6 +108,7 @@ color = Color(1, 0.75686276, 0.1764706, 1)
 [node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_qmcey")]
 position = Vector2(815, 389)
 LabelText = "Все должно было закончиться иначе"
+stage = 4
 
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("2_b5a8s")]
 position = Vector2(543, 231)

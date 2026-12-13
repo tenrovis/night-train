@@ -108,6 +108,7 @@ color = Color(1, 0.75686276, 0.1764706, 1)
 [node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_hwyks")]
 position = Vector2(815, 389)
 LabelText = "Ты будешь жить, дорогая"
+stage = 3
 
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("2_8gs74")]
 position = Vector2(543, 231)

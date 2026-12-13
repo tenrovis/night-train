@@ -8,10 +8,12 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5pd38"]
 size = Vector2(69, 40)
 
-[node name="Memory" type="Area2D" unique_id=709900893 node_paths=PackedStringArray("memoryLabel")]
+[node name="Memory" type="Area2D" unique_id=709900893 node_paths=PackedStringArray("memoryLabel", "fish", "aquarium")]
 script = ExtResource("1_kh0cx")
 memoryLabel = NodePath("CanvasLayer/Label")
 LabelText = "Hello "
+fish = NodePath("Fish")
+aquarium = NodePath("Sprite2D")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1735588519]
 position = Vector2(0.5, -90)
