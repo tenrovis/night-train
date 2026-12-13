@@ -56,10 +56,6 @@ position = Vector2(3002, 203.75)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_7nqeb")
 
-[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_27mfg")]
-position = Vector2(815, 364)
-LabelText = "Назовем рыбку Ниджи"
-
 [node name="window1" type="ColorRect" parent="." unique_id=845252464]
 clip_contents = true
 offset_left = 500.0
@@ -108,6 +104,10 @@ offset_top = 48.0
 offset_right = -1444.0
 offset_bottom = 54.0
 color = Color(1, 0.75686276, 0.1764706, 1)
+
+[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_27mfg")]
+position = Vector2(815, 364)
+LabelText = "Назовем рыбку Ниджи"
 
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("2_27mfg")]
 position = Vector2(543, 231)

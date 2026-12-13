@@ -105,6 +105,10 @@ offset_right = -1444.0
 offset_bottom = 54.0
 color = Color(1, 0.75686276, 0.1764706, 1)
 
+[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_hwyks")]
+position = Vector2(815, 364)
+LabelText = "Ты будешь жить, дорогая"
+
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("2_8gs74")]
 position = Vector2(543, 231)
 
@@ -113,10 +117,6 @@ position = Vector2(2960, 340)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=566959097]
 shape = SubResource("RectangleShape2D_t5jfb")
-
-[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_hwyks")]
-position = Vector2(815, 364)
-LabelText = "Ты будешь жить, дорогая"
 
 [node name="WheelsSound" type="AudioStreamPlayer" parent="." unique_id=880790752]
 stream = ExtResource("4_4fm7n")

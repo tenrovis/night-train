@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://barwe73inbpuy"]
 
 [ext_resource type="Script" uid="uid://c4d14uhwekt3o" path="res://memory.gd" id="1_kh0cx"]
+[ext_resource type="Texture2D" uid="uid://dc50ir1dctw8r" path="res://aquarium.png" id="2_fx0hl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5pd38"]
 size = Vector2(42, 37)
@@ -15,6 +16,7 @@ position = Vector2(0, 4.5)
 shape = SubResource("RectangleShape2D_5pd38")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1022860451]
+visible = false
 offset_left = -16.0
 offset_top = -9.0
 offset_right = 16.0
@@ -36,6 +38,11 @@ offset_top = -23.0
 offset_right = 20.0
 grow_horizontal = 2
 grow_vertical = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=383803813]
+position = Vector2(0, 2)
+scale = Vector2(0.375, 0.46875)
+texture = ExtResource("2_fx0hl")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]
