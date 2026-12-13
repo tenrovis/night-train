@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dc50ir1dctw8r" path="res://aquarium.png" id="2_fx0hl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5pd38"]
-size = Vector2(42, 37)
+size = Vector2(69, 40)
 
 [node name="Memory" type="Area2D" unique_id=709900893 node_paths=PackedStringArray("memoryLabel")]
 script = ExtResource("1_kh0cx")
@@ -12,7 +12,7 @@ memoryLabel = NodePath("CanvasLayer/Label")
 LabelText = "Hello "
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1735588519]
-position = Vector2(0, 4.5)
+position = Vector2(0.5, -90)
 shape = SubResource("RectangleShape2D_5pd38")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1022860451]
@@ -40,9 +40,15 @@ grow_horizontal = 2
 grow_vertical = 0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=383803813]
-position = Vector2(0, 2)
-scale = Vector2(0.375, 0.46875)
+position = Vector2(0, -90)
+scale = Vector2(0.6, 0.6)
 texture = ExtResource("2_fx0hl")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1144759925]
+offset_left = -30.0
+offset_top = -70.0
+offset_right = 30.0
+color = Color(0.09921434, 0.038466487, 0.012060784, 1)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

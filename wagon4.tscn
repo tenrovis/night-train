@@ -106,7 +106,7 @@ offset_bottom = 54.0
 color = Color(1, 0.75686276, 0.1764706, 1)
 
 [node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_qmcey")]
-position = Vector2(815, 364)
+position = Vector2(815, 389)
 LabelText = "Все должно было закончиться иначе"
 
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("2_b5a8s")]

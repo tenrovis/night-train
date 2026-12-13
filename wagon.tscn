@@ -106,7 +106,7 @@ offset_bottom = 54.0
 color = Color(1, 0.75686276, 0.1764706, 1)
 
 [node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_c5bxp")]
-position = Vector2(1757, 366)
+position = Vector2(1757, 389)
 LabelText = "Это же та рыбка, которую я хотел подарить Френсис .Она так и не узнала, что я купил её заранее"
 
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("1_7nqeb")]
