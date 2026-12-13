@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://player.tscn" id="2_27mfg"]
 [ext_resource type="PackedScene" uid="uid://barwe73inbpuy" path="res://memory.tscn" id="3_27mfg"]
 [ext_resource type="AudioStream" uid="uid://s1r74mimncee" path="res://wheels.ogg" id="4_cinl7"]
+[ext_resource type="Script" uid="uid://bukbsvkui7rra" path="res://window.gd" id="5_lln4y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3qa"]
 size = Vector2(2776, 18.5)
@@ -26,7 +27,7 @@ offset_left = 236.0
 offset_top = 2.0
 offset_right = 3005.0
 offset_bottom = 408.0
-color = Color(0.119429715, 0.20324525, 0.18767425, 1)
+color = Color(0.31537217, 0.20469126, 0.03846417, 1)
 
 [node name="FloorColor" type="ColorRect" parent="." unique_id=830925292]
 offset_left = 236.0
@@ -55,6 +56,59 @@ position = Vector2(3002, 203.75)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_7nqeb")
 
+[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_27mfg")]
+position = Vector2(815, 364)
+LabelText = "Назовем рыбку Ниджи"
+
+[node name="window1" type="ColorRect" parent="." unique_id=845252464]
+clip_contents = true
+offset_left = 500.0
+offset_top = 86.0
+offset_right = 1077.0
+offset_bottom = 194.0
+color = Color(0.110725455, 0.116559796, 0.17815992, 1)
+script = ExtResource("5_lln4y")
+
+[node name="Light" type="ColorRect" parent="window1" unique_id=444593212]
+layout_mode = 0
+offset_left = 250.0
+offset_top = 48.0
+offset_right = 256.0
+offset_bottom = 54.0
+color = Color(1, 0.75686276, 0.1764706, 1)
+
+[node name="window2" type="ColorRect" parent="." unique_id=1741030522]
+offset_left = 1350.0
+offset_top = 86.0
+offset_right = 1927.0
+offset_bottom = 194.0
+color = Color(0.110725455, 0.116559796, 0.17815992, 1)
+script = ExtResource("5_lln4y")
+
+[node name="Light" type="ColorRect" parent="window2" unique_id=85277257]
+layout_mode = 0
+offset_left = -600.0
+offset_top = 48.0
+offset_right = -594.0
+offset_bottom = 54.0
+color = Color(1, 0.75686276, 0.1764706, 1)
+
+[node name="window3" type="ColorRect" parent="." unique_id=1601873856]
+offset_left = 2200.0
+offset_top = 86.0
+offset_right = 2777.0
+offset_bottom = 194.0
+color = Color(0.110725455, 0.116559796, 0.17815992, 1)
+script = ExtResource("5_lln4y")
+
+[node name="Light" type="ColorRect" parent="window3" unique_id=34465741]
+layout_mode = 0
+offset_left = -1450.0
+offset_top = 48.0
+offset_right = -1444.0
+offset_bottom = 54.0
+color = Color(1, 0.75686276, 0.1764706, 1)
+
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("2_27mfg")]
 position = Vector2(543, 231)
 
@@ -63,10 +117,6 @@ position = Vector2(2960, 340)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=566959097]
 shape = SubResource("RectangleShape2D_t5jfb")
-
-[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_27mfg")]
-position = Vector2(815, 364)
-LabelText = "Назовем рыбку Ниджи"
 
 [node name="WheelsSound" type="AudioStreamPlayer" parent="." unique_id=880790752]
 stream = ExtResource("4_cinl7")
