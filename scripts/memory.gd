@@ -5,6 +5,8 @@ var player_near = false
 @export var stage: int = 1
 @export var fish: Sprite2D
 @export var aquarium: Sprite2D
+@export var fade: ColorRect
+
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Buck":
@@ -19,7 +21,13 @@ func _on_body_exited(body: Node2D) -> void:
 func _process(_delta):
 	if player_near and Input.is_action_just_pressed("interact"):
 		memoryLabel.visible=true
-	
+		if stage == 0:
+			await get_tree().create_timer(3.0).timeout
+			var tween = create_tween()
+			tween.tween_property(fade, "modulate:a", 1.0, 2.0)
+			await tween.finished
+			await get_tree().create_timer(3).timeout
+			get_tree().quit()
 	
 func _ready():
 	memoryLabel.text=LabelText

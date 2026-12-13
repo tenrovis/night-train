@@ -54,10 +54,11 @@ position = Vector2(3002, 203.75)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_7nqeb")
 
-[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("2_r8v6l")]
+[node name="Memory" parent="." unique_id=709900893 node_paths=PackedStringArray("fade") instance=ExtResource("2_r8v6l")]
 position = Vector2(2618, 458)
 LabelText = "Здравствуйте, знакомы?"
 stage = 0
+fade = NodePath("../Ending/Fade")
 
 [node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("3_pvkk7")]
 position = Vector2(543, 231)
@@ -75,3 +76,14 @@ flip_h = true
 position = Vector2(2584, 243)
 texture = ExtResource("6_apxtv")
 flip_h = true
+
+[node name="Ending" type="CanvasLayer" parent="." unique_id=1829907418]
+
+[node name="Fade" type="ColorRect" parent="Ending" unique_id=2137459038]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
