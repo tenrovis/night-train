@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc50ir1dctw8r"
-path="res://.godot/imported/aquarium.png-6bbd0d0846059d3497c2b318458e6d32.ctex"
+uid="uid://c3iwogbkp5u51"
+path="res://.godot/imported/buck.png-fdc2cbb58b4b4eafeb3b18c1bc2dfa9b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://aquarium.png"
-dest_files=["res://.godot/imported/aquarium.png-6bbd0d0846059d3497c2b318458e6d32.ctex"]
+source_file="res://art/buck.png"
+dest_files=["res://.godot/imported/buck.png-fdc2cbb58b4b4eafeb3b18c1bc2dfa9b.ctex"]
 
 [params]
 

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cii7qhdf0ntdl"]
 
-[ext_resource type="Script" uid="uid://behbfiec33l4r" path="res://player.gd" id="1_onrkg"]
-[ext_resource type="Texture2D" uid="uid://c3iwogbkp5u51" path="res://buck.png" id="2_onrkg"]
-[ext_resource type="Script" uid="uid://d2p5jp00r0w1k" path="res://camera_2d.gd" id="3_i3pqv"]
+[ext_resource type="Script" uid="uid://behbfiec33l4r" path="res://scripts/player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://c3iwogbkp5u51" path="res://art/buck.png" id="2_onrkg"]
+[ext_resource type="Script" uid="uid://d2p5jp00r0w1k" path="res://scripts/camera_2d.gd" id="3_i3pqv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_f6a36"]
 size = Vector2(65, 186)

@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cjlvisjdn7olq"]
 
-[ext_resource type="Script" uid="uid://bcek60qp6q57" path="res://wagon.gd" id="1_ph1ng"]
-[ext_resource type="PackedScene" uid="uid://barwe73inbpuy" path="res://memory.tscn" id="3_x8osn"]
-[ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://player.tscn" id="4_ardar"]
-[ext_resource type="Texture2D" uid="uid://xjtldvdhhkon" path="res://frances.png" id="4_ph1ng"]
-[ext_resource type="Texture2D" uid="uid://xrhu34xgv1w6" path="res://fish.png" id="5_7u0im"]
-[ext_resource type="AudioStream" uid="uid://s1r74mimncee" path="res://wheels.ogg" id="5_xucfa"]
+[ext_resource type="Script" uid="uid://bcek60qp6q57" path="res://scripts/wagon.gd" id="1_6f2a1"]
+[ext_resource type="PackedScene" uid="uid://barwe73inbpuy" path="res://scenes/memory.tscn" id="2_r8v6l"]
+[ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://scenes/player.tscn" id="3_pvkk7"]
+[ext_resource type="AudioStream" uid="uid://s1r74mimncee" path="res://audio/wheels.ogg" id="4_1oqhx"]
+[ext_resource type="Texture2D" uid="uid://xjtldvdhhkon" path="res://art/frances.png" id="5_u5530"]
+[ext_resource type="Texture2D" uid="uid://xrhu34xgv1w6" path="res://art/fish.png" id="6_apxtv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3qa"]
 size = Vector2(2776, 18.5)
@@ -17,8 +17,8 @@ size = Vector2(2755.25, 18.5)
 size = Vector2(369.125, 20)
 
 [node name="Wagon" type="Node2D" unique_id=1688792312]
-script = ExtResource("1_ph1ng")
-next_wagon = "res://station.tscn"
+script = ExtResource("1_6f2a1")
+next_wagon = "res://scenes/station.tscn"
 
 [node name="TrainBack" type="ColorRect" parent="." unique_id=1576902538]
 offset_left = 236.0
@@ -54,24 +54,24 @@ position = Vector2(3002, 203.75)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_7nqeb")
 
-[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_x8osn")]
+[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("2_r8v6l")]
 position = Vector2(2618, 458)
 LabelText = "Здравствуйте, знакомы?"
 stage = 0
 
-[node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("4_ardar")]
+[node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("3_pvkk7")]
 position = Vector2(543, 231)
 
 [node name="WheelsSound" type="AudioStreamPlayer" parent="." unique_id=880790752]
-stream = ExtResource("5_xucfa")
+stream = ExtResource("4_1oqhx")
 autoplay = true
 
 [node name="Frances" type="Sprite2D" parent="." unique_id=938466050]
 position = Vector2(2603, 268)
-texture = ExtResource("4_ph1ng")
+texture = ExtResource("5_u5530")
 flip_h = true
 
 [node name="Fish" type="Sprite2D" parent="." unique_id=806997335]
 position = Vector2(2584, 243)
-texture = ExtResource("5_7u0im")
+texture = ExtResource("6_apxtv")
 flip_h = true

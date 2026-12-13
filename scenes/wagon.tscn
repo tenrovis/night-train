@@ -1,10 +1,10 @@
-[gd_scene format=3 uid="uid://b7kpy78s0jk3x"]
+[gd_scene format=3 uid="uid://di3u1uayh3in4"]
 
-[ext_resource type="Script" uid="uid://bcek60qp6q57" path="res://wagon.gd" id="1_mal8g"]
-[ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://player.tscn" id="2_27mfg"]
-[ext_resource type="PackedScene" uid="uid://barwe73inbpuy" path="res://memory.tscn" id="3_27mfg"]
-[ext_resource type="AudioStream" uid="uid://s1r74mimncee" path="res://wheels.ogg" id="4_cinl7"]
-[ext_resource type="Script" uid="uid://bukbsvkui7rra" path="res://window.gd" id="5_lln4y"]
+[ext_resource type="PackedScene" uid="uid://cii7qhdf0ntdl" path="res://scenes/player.tscn" id="1_7nqeb"]
+[ext_resource type="Script" uid="uid://bcek60qp6q57" path="res://scripts/wagon.gd" id="1_xo3qa"]
+[ext_resource type="PackedScene" uid="uid://barwe73inbpuy" path="res://scenes/memory.tscn" id="3_c5bxp"]
+[ext_resource type="Script" uid="uid://bukbsvkui7rra" path="res://scripts/window.gd" id="4_f062u"]
+[ext_resource type="AudioStream" uid="uid://s1r74mimncee" path="res://audio/wheels.ogg" id="5_8lrqa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xo3qa"]
 size = Vector2(2776, 18.5)
@@ -19,15 +19,15 @@ size = Vector2(369.125, 20)
 size = Vector2(40, 100)
 
 [node name="Wagon" type="Node2D" unique_id=1688792312]
-script = ExtResource("1_mal8g")
-next_wagon = "res://wagon3.tscn"
+script = ExtResource("1_xo3qa")
+next_wagon = "res://scenes/wagon2.tscn"
 
 [node name="TrainBack" type="ColorRect" parent="." unique_id=1576902538]
 offset_left = 236.0
 offset_top = 2.0
 offset_right = 3005.0
 offset_bottom = 408.0
-color = Color(0.31537217, 0.20469126, 0.03846417, 1)
+color = Color(0.2901961, 0.20784314, 0.1882353, 1)
 
 [node name="FloorColor" type="ColorRect" parent="." unique_id=830925292]
 offset_left = 236.0
@@ -56,16 +56,16 @@ position = Vector2(3002, 203.75)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_7nqeb")
 
-[node name="window1" type="ColorRect" parent="." unique_id=845252464]
+[node name="window1" type="ColorRect" parent="." unique_id=536606171]
 clip_contents = true
 offset_left = 500.0
 offset_top = 86.0
 offset_right = 1077.0
 offset_bottom = 194.0
 color = Color(0.110725455, 0.116559796, 0.17815992, 1)
-script = ExtResource("5_lln4y")
+script = ExtResource("4_f062u")
 
-[node name="Light" type="ColorRect" parent="window1" unique_id=444593212]
+[node name="Light" type="ColorRect" parent="window1" unique_id=1574075515]
 layout_mode = 0
 offset_left = 250.0
 offset_top = 48.0
@@ -73,15 +73,15 @@ offset_right = 256.0
 offset_bottom = 54.0
 color = Color(1, 0.75686276, 0.1764706, 1)
 
-[node name="window2" type="ColorRect" parent="." unique_id=1741030522]
+[node name="window2" type="ColorRect" parent="." unique_id=902281156]
 offset_left = 1350.0
 offset_top = 86.0
 offset_right = 1927.0
 offset_bottom = 194.0
 color = Color(0.110725455, 0.116559796, 0.17815992, 1)
-script = ExtResource("5_lln4y")
+script = ExtResource("4_f062u")
 
-[node name="Light" type="ColorRect" parent="window2" unique_id=85277257]
+[node name="Light" type="ColorRect" parent="window2" unique_id=12475618]
 layout_mode = 0
 offset_left = -600.0
 offset_top = 48.0
@@ -89,15 +89,15 @@ offset_right = -594.0
 offset_bottom = 54.0
 color = Color(1, 0.75686276, 0.1764706, 1)
 
-[node name="window3" type="ColorRect" parent="." unique_id=1601873856]
+[node name="window3" type="ColorRect" parent="." unique_id=1182069031]
 offset_left = 2200.0
 offset_top = 86.0
 offset_right = 2777.0
 offset_bottom = 194.0
 color = Color(0.110725455, 0.116559796, 0.17815992, 1)
-script = ExtResource("5_lln4y")
+script = ExtResource("4_f062u")
 
-[node name="Light" type="ColorRect" parent="window3" unique_id=34465741]
+[node name="Light" type="ColorRect" parent="window3" unique_id=31834298]
 layout_mode = 0
 offset_left = -1450.0
 offset_top = 48.0
@@ -105,11 +105,11 @@ offset_right = -1444.0
 offset_bottom = 54.0
 color = Color(1, 0.75686276, 0.1764706, 1)
 
-[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_27mfg")]
-position = Vector2(815, 389)
-LabelText = "Назовем рыбку Ниджи"
+[node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_c5bxp")]
+position = Vector2(1757, 389)
+LabelText = "Это же та рыбка, которую я хотел подарить Френсис .Она так и не узнала, что я купил её заранее"
 
-[node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("2_27mfg")]
+[node name="Buck" parent="." unique_id=1271210973 instance=ExtResource("1_7nqeb")]
 position = Vector2(543, 231)
 
 [node name="Door" type="Area2D" parent="." unique_id=1929184286]
@@ -118,8 +118,8 @@ position = Vector2(2960, 340)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=566959097]
 shape = SubResource("RectangleShape2D_t5jfb")
 
-[node name="WheelsSound" type="AudioStreamPlayer" parent="." unique_id=880790752]
-stream = ExtResource("4_cinl7")
+[node name="WheelsSound" type="AudioStreamPlayer" parent="." unique_id=1125224277]
+stream = ExtResource("5_8lrqa")
 autoplay = true
 
 [connection signal="body_entered" from="Door" to="." method="_on_door_body_entered"]

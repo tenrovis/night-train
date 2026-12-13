@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://barwe73inbpuy"]
 
-[ext_resource type="Script" uid="uid://c4d14uhwekt3o" path="res://memory.gd" id="1_kh0cx"]
-[ext_resource type="Texture2D" uid="uid://dc50ir1dctw8r" path="res://aquarium.png" id="2_fx0hl"]
-[ext_resource type="Texture2D" uid="uid://xrhu34xgv1w6" path="res://fish.png" id="3_i0w3r"]
-[ext_resource type="Script" uid="uid://cbcp4htclywi7" path="res://fish.gd" id="4_bg8vu"]
+[ext_resource type="Script" uid="uid://c4d14uhwekt3o" path="res://scripts/memory.gd" id="1_kh0cx"]
+[ext_resource type="Texture2D" uid="uid://dc50ir1dctw8r" path="res://art/aquarium.png" id="2_fx0hl"]
+[ext_resource type="Texture2D" uid="uid://xrhu34xgv1w6" path="res://art/fish.png" id="3_i0w3r"]
+[ext_resource type="Script" uid="uid://cbcp4htclywi7" path="res://scripts/fish.gd" id="4_bg8vu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5pd38"]
 size = Vector2(69, 40)
