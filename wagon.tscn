@@ -116,7 +116,7 @@ shape = SubResource("RectangleShape2D_t5jfb")
 
 [node name="Memory" parent="." unique_id=709900893 instance=ExtResource("3_c5bxp")]
 position = Vector2(1757, 366)
-LabelText = "Hello Buck"
+LabelText = "Это же та рыбка, которую я хотел подарить Френсис .Она так и не узнала, что я купил её заранее"
 
 [node name="WheelsSound" type="AudioStreamPlayer" parent="." unique_id=1125224277]
 stream = ExtResource("5_8lrqa")
